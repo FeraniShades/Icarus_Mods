@@ -39,8 +39,8 @@
     {
       "name": "Ferani Buyable Beasts",
       "author": "Ferani",
-      "version": "1.0",
-      "compatibility": "256",
+      "version": "1.1",
+      "compatibility": "264",
       "description": "All tamed animals are available for purchase at the Workshop. You will get a randomly assigned sex and genetics.",
       "imageURL": "https://github.com/FeraniShades/Icarus_Mods/blob/main/Ferani_Buyable_Beasts.png",
       "readmeURL": "https://github.com/FeraniShades/Icarus_Mods/blob/main/Ferani_Buyable_Beasts_README.md",
@@ -183,8 +183,8 @@
     {
       "name": "Ferani Open Season",
       "author": "Ferani",
-      "version": "1.0",
-      "compatibility": "256",
+      "version": "1.1",
+      "compatibility": "264",
       "description": "Buy any wild creature or creature bundle from the workshop for custom hunts.",
       "imageURL": "https://github.com/FeraniShades/Icarus_Mods/tree/main/Ferani_Open_Season.png",
       "readmeURL": "https://github.com/FeraniShades/Icarus_Mods/tree/main/Ferani_Open_Season_README.md",

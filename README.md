@@ -1,6 +1,8 @@
 # Icarus Mods by Ferani
 Mods made for the game Icarus by Ferani Shades.
 
+I am currently on hiatus from modding the game, but you are always welcome to reach out.
+
 ## Regular mods
 
 ### [Ferani's Baby Boom](https://www.nexusmods.com/icarus/mods/310)

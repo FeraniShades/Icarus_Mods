@@ -55,3 +55,7 @@ Choose the EXMODZ-file you just downloaded (extract it from ZIP), and it will sh
 Add it to your list of "Mods to Install" by double-clicking on the mod name
 Merge it by itself or with other mods (there may be conflicts, so keep an eye on what is being merged)
 Play!
+
+CHANGELOG:
+1.1
+Updated with new animals

@@ -127,3 +127,7 @@ PAK-files:
 PAK-files are more likely to stop working after the weekly updates, so use at your own risk. Try using the EXMODZ-version with the Icarus Mod Manager instead. If the PAK-version breaks, send me a message and I will try to update it.
 
 Feedback and suggestions are welcome!
+
+CHANGELOG:
+1.1
+Updated with new animals
